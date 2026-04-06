@@ -26,6 +26,6 @@ public class ProductTest extends BaseTest {
                 cartPage.getItemName()
         );
 
-        cartPage.removeItem();
+        cartPage.removeBackPackItem();
     }
 }
